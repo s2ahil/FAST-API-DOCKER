@@ -4,7 +4,7 @@ A super simple but production-ready FastAPI project that **deploys automatically
 
 ##  What You Get
 
-- Python FastAPI app (with `/`, `/health`, and `/reverse` endpoints)
+- Python FastAPI app (with `/`, `/health`, and `/uppercase` endpoints)
 - Modern project structure (no frameworks or boilerplate, just code)
 - Live deployment to Render – 100% free tier
 - Automated CI/CD pipeline (push to main → instant deploy)
